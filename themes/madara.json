@@ -1,10 +1,10 @@
 {
   "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
-  "name": "Jubby",
-  "author": "Zeke John",
+  "name": "Madara",
+  "author": "David Alecrim",
   "themes": [
     {
-      "name": "Jubby",
+      "name": "Madara",
       "appearance": "dark",
       "style": {
         "background": "#161722",

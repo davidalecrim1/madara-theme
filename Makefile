@@ -1,4 +1,4 @@
-EXTENSION_NAME := jubby
+EXTENSION_NAME := madara
 
 ifeq ($(OS),Windows_NT)
 	THEMES_DIR := $(APPDATA)/Zed/themes
