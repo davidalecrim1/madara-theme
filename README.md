@@ -1,6 +1,6 @@
 # Madara Theme for Zed
 
-A simple and pleasant dark theme for [Zed](https://zed.dev/) inspired by [jubby-theme](https://github.com/zeke-john/jubby-theme), Tokyo Night and specially LazyVim.
+A simple and pleasant dark theme for [Zed](https://zed.dev/) inspired by [Jubby](https://github.com/zeke-john/jubby-theme), Tokyo Night and specially LazyVim.
 
 [Symbols Icons](https://zed.dev/extensions/symbols) pair well with this theme, and are used in the screenshots below.
 
